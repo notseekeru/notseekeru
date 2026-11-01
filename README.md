@@ -34,6 +34,7 @@ Workflow: NixOS, Neovim, Tmux, Pi-agent + Deepseek v4.1 Flash 1017
 
 - Rebuilding the raw TCP socket server in C to eliminate weakness in C and in manual memory management and os internals.
 - DB Internals, System Design and Distributed systems (DDIA, Distributed Database load, Sharding, WAL, Pooling, Bouncer, Caching & Deployment Strategies, etc...)
+- From-scratch systems primitives. Interpreter, lexer, Git, WAL decoder, job queue, rate limiter, JWT library, etc...
 - Multi Node Kubernetes to learn etcd management, Deployment patterns, Fault Tolerance, Draining, Scaling, Storage design, and Networking topology
 ---
 
