@@ -28,7 +28,7 @@
 
 just an enthusiastic computer engineering undergrad with a passion for technology.  
 
-Workflow: Tailscale, NixOS, Neovim, Tmux, Pi-agent + Deepseek v4.1 Flash 1017  
+Workflow: Tailscale, NixOS, Neovim, Tmux, Pi-agent + Deepseek v4.1 Flash
 
 🎯 Roadmap Projects (Ordered by priority):
 
